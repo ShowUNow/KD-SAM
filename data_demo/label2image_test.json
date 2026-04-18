@@ -1,0 +1,17 @@
+{
+    "KD-SAM/data_demo/masks/case0002_96_aorta.png": "KD-SAM/data_demo/images/case0002_96.png",
+    "KD-SAM/data_demo/masks/case0002_96_gallbladder.png": "KD-SAM/data_demo/images/case0002_96.png",
+    "KD-SAM/data_demo/masks/case0002_96_left_kidney.png": "KD-SAM/data_demo/images/case0002_96.png",
+    "KD-SAM/data_demo/masks/case0002_96_liver.png": "KD-SAM/data_demo/images/case0002_96.png",
+    "KD-SAM/data_demo/masks/case0002_96_pancreas.png": "KD-SAM/data_demo/images/case0002_96.png",
+    "KD-SAM/data_demo/masks/case0002_96_right_kidney.png": "KD-SAM/data_demo/images/case0002_96.png",
+    "KD-SAM/data_demo/masks/case0002_96_stomach.png": "KD-SAM/data_demo/images/case0002_96.png",
+
+    "KD-SAM/data_demo/masks/case0003_130_aorta.png": "KD-SAM/data_demo/images/case0003_130.png",
+    "KD-SAM/data_demo/masks/case0003_130_left_kidney.png": "KD-SAM/data_demo/images/case0003_130.png",
+    "KD-SAM/data_demo/masks/case0003_130_liver.png": "KD-SAM/data_demo/images/case0003_130.png",
+    "KD-SAM/data_demo/masks/case0003_130_pancreas.png": "KD-SAM/data_demo/images/case0003_130.png",
+    "KD-SAM/data_demo/masks/case0003_130_right_kidney.png": "KD-SAM/data_demo/images/case0003_130.png",
+    "KD-SAM/data_demo/masks/case0003_130_spleen.png": "KD-SAM/data_demo/images/case0003_130.png"
+
+}
